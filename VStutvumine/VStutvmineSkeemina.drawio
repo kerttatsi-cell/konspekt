@@ -1,0 +1,43 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="HJKHsnO5tV7HKevWrvJ9">
+    <mxGraphModel dx="666" dy="1082" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--3" edge="1" parent="1" source="3FYHiQNSKKmzS7QQs-w--1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="3FYHiQNSKKmzS7QQs-w--2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#6c8ebf;strokeWidth=1;fontSize=13;fillColor=#dae8fc;gradientColor=#7ea6e0;" value="Algus" vertex="1">
+          <mxGeometry height="80" width="120" x="70" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--5" edge="1" parent="1" source="3FYHiQNSKKmzS7QQs-w--2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="3FYHiQNSKKmzS7QQs-w--4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=13;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1;gradientColor=#ea6b66;" value="Tekita string andmetüüpi muutja &#39;&#39;sõnum&#39;&#39; mis on hetkel tühi" vertex="1">
+          <mxGeometry height="90" width="130" x="65" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--7" edge="1" parent="1" source="3FYHiQNSKKmzS7QQs-w--4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="3FYHiQNSKKmzS7QQs-w--6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--4" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="Kuva kasutajale sõnum &#39;&#39;Hello, World!&quot;" vertex="1">
+          <mxGeometry height="110" width="155" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--9" edge="1" parent="1" source="3FYHiQNSKKmzS7QQs-w--6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="3FYHiQNSKKmzS7QQs-w--8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="Oota kuni kasutaja sisestab muutujasse &#39;&#39;sõnum&#39;&#39; mingisuguse teksti." vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--11" edge="1" parent="1" source="3FYHiQNSKKmzS7QQs-w--8" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="3FYHiQNSKKmzS7QQs-w--10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--8" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="Kuva kasutaja muutujas &#39;&#39;sõnum&#39;&#39; olev tekst." vertex="1">
+          <mxGeometry height="110" width="165" x="30" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="3FYHiQNSKKmzS7QQs-w--10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="Lõpp" vertex="1">
+          <mxGeometry height="50" width="120" x="53" y="710" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
